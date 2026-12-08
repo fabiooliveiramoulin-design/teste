@@ -8,6 +8,7 @@
   document.querySelectorAll("[data-i]").forEach(function (el) { PT[el.dataset.i] = el.hasAttribute("data-html") ? el.innerHTML : el.textContent; });
   document.querySelectorAll("[data-alt]").forEach(function (el) { PT["alt:" + el.dataset.alt] = el.alt; });
   var T = window.HC_T || {}, cur = "pt";
+  T.es = T.es || {}; T.en = T.en || {}; if (!T.es.kEntrar) T.es.kEntrar = "Ingresar"; if (!T.en.kEntrar) T.en.kEntrar = "Sign in";
 
   function setLang(l) {
     cur = l;
