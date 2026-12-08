@@ -199,3 +199,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(233,243,240,.12);paddin
 .vshort .vnote:empty{display:none}
 
 .lx{display:none}html[lang^=pt] .lx-pt,html[lang=es] .lx-es,html[lang^=en] .lx-en{display:inline}
+
+.menu a.entrar{border:1.5px solid var(--led);border-radius:999px;padding:5px 14px;margin-left:4px;opacity:1;font-weight:600}.menu a.entrar:hover,.menu a.entrar[aria-current="page"]{background:var(--led);color:#05241C}
+@media (max-width:900px){.menu a.entrar{border:0;border-bottom:1px solid rgba(233,243,240,.1);border-radius:0;padding:12px 0;margin:0;color:var(--led)}.menu a.entrar:hover{background:none}}
