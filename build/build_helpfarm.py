@@ -91,7 +91,7 @@ def shell(pg, path, title, body, desc, extra=""):
       <a href="investidores.html">{pg.t("Investidores", "Inversionistas", "Investors")}</a></div>
     <div><h4>{pg.t("Tecnologia", "Tecnología", "Technology")}</h4>
       {pg.t("Motor RAPP, desenvolvido pela Moulin", "Motor RAPP, desarrollado por Moulin", "RAPP engine, developed by Moulin", "p")}</div>
-    <div class="legal">© 2026 Help Farm · {pg.t("Projeto em fase de desenvolvimento. Ilustrações esquemáticas; configuração final da unidade móvel e dos instrumentos a definir.", "Proyecto en fase de desarrollo. Ilustraciones esquemáticas; configuración final de la unidad móvil y de los instrumentos a definir.", "Project in development. Schematic illustrations; final configuration of the mobile unit and the instruments to be defined.")}</div>
+    <div class="legal">© 2026 Help Farm · {pg.t("Projeto em fase de testes. Ilustrações esquemáticas; configuração final da unidade móvel e dos instrumentos a definir.", "Proyecto en fase de pruebas. Ilustraciones esquemáticas; configuración final de la unidad móvil y de los instrumentos a definir.", "Project in testing. Schematic illustrations; final configuration of the mobile unit and the instruments to be defined.")}</div>
   </div>
 </footer>
 <script>window.HC_T={json.dumps({"es": pg.es, "en": pg.en}, ensure_ascii=False)};</script>

@@ -1,5 +1,5 @@
 # Página "Plataforma" (plataforma.html): motores do RAPP, Agentes, Gêmeo digital, Passaporte da Fazenda,
-# culturas atendidas e gestão do dia a dia. Sem valores, sem nomes de clientes; funcionalidades em desenvolvimento.
+# culturas atendidas e gestão do dia a dia. Sem valores, sem nomes de clientes; funcionalidades em testes.
 import sys
 _m = sys.modules["__main__"]
 Page, shell, feats, card = _m.Page, _m.shell, _m.feats, _m.card
@@ -92,7 +92,7 @@ def plataforma():
         (("Mapas e zonas de manejo", "vigor por satélite e drone, com aplicação em taxa variável"), ("Mapas y zonas de manejo", "vigor por satélite y dron, con aplicación en dosis variable"), ("Maps and management zones", "vigour from satellite and drone, with variable-rate application")),
         (("Ligação com o sistema de gestão da fazenda", "notas, estoque e centros de custo vêm do sistema que a fazenda já usa"), ("Conexión con el sistema de gestión", "comprobantes, stock y centros de costo vienen del sistema que el establecimiento ya usa"), ("Link to the farm's management system", "invoices, stock and cost centres come from the system the farm already uses")),
     ])}
-    {pg.t("O Help Farm não certifica: prepara a fazenda para a auditoria da certificadora. Plataforma em desenvolvimento; as funções desta página entram por etapas e as datas são previsões.", "Help Farm no certifica: prepara el establecimiento para la auditoría de la certificadora. Plataforma en desarrollo; las funciones de esta página entran por etapas y las fechas son previsiones.", "Help Farm does not certify: it prepares the farm for the certifier's audit. Platform in development; the features on this page arrive in stages and dates are forecasts.", "p", "note")}
+    {pg.t("O Help Farm não certifica: prepara a fazenda para a auditoria da certificadora. Plataforma em testes; as funções desta página entram por etapas e as datas são previsões.", "Help Farm no certifica: prepara el establecimiento para la auditoría de la certificadora. Plataforma en pruebas; las funciones de esta página entran por etapas y las fechas son previsiones.", "Help Farm does not certify: it prepares the farm for the certifier's audit. Platform in testing; the features on this page arrive in stages and dates are forecasts.", "p", "note")}
   </div>
 </section>
 '''
