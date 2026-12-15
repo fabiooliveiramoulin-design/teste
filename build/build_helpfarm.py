@@ -28,6 +28,7 @@ class Page:
 NAV = [("index.html", "Início", "Inicio", "Home"),
        ("unidade-movel.html", "Unidade móvel", "Unidad móvil", "Mobile unit"),
        ("tecnologia.html", "Tecnologia", "Tecnología", "Technology"),
+       ("plataforma.html", "Plataforma", "Plataforma", "Platform"),
        ("energia.html", "Energia", "Energía", "Energy"),
        ("certificacao.html", "Certificação", "Certificación", "Certification"),
        ("investidores.html", "Investidores", "Inversionistas", "Investors")]
@@ -84,6 +85,7 @@ def shell(pg, path, title, body, desc, extra=""):
     <div><h4>Help Farm</h4>
       <a href="unidade-movel.html">{pg.t("Unidade móvel de medição", "Unidad móvil de medición", "Mobile measuring unit")}</a>
       <a href="tecnologia.html">{pg.t("Motor RAPP e o que medimos", "Motor RAPP y qué medimos", "RAPP engine and what we measure")}</a>
+      <a href="plataforma.html">{pg.t("Plataforma: motores, agentes e Passaporte", "Plataforma: motores, agentes y Pasaporte", "Platform: engines, agents and Passport")}</a>
       <a href="energia.html">{pg.t("Economia de energia e solar", "Ahorro de energía y solar", "Energy savings and solar")}</a>
       <a href="certificacao.html">{pg.t("Certificação de origem", "Certificación de origen", "Origin certification")}</a>
       <a href="investidores.html">{pg.t("Investidores", "Inversionistas", "Investors")}</a></div>
@@ -565,7 +567,8 @@ def investidores():
 from hf_cert import cert_band, certificacao, lote_demo  # noqa: E402
 from hf_media import film, explainer  # noqa: E402
 from hf_energia import energia  # noqa: E402
+from hf_plataforma import plataforma  # noqa: E402
 
 if __name__ == "__main__":
-    home(); movel(); tecnologia(); energia(); investidores(); certificacao(); lote_demo()
+    home(); movel(); tecnologia(); plataforma(); energia(); investidores(); certificacao(); lote_demo()
     print("ok")
